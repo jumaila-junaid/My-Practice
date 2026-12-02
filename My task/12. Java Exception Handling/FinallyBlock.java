@@ -12,7 +12,7 @@ public class FinallyBlock {
             System.out.print("Enter first number: ");
             int a = input.nextInt();
 
-            System.out.print("Enetr second number: ");
+            System.out.print("Enter second number: ");
             int b = input.nextInt();
 
             // Throws ArithmeticException if b is 0
