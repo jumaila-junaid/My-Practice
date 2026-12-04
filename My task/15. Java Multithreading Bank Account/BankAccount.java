@@ -17,7 +17,7 @@ public class BankAccount {
         // Withdraw only if enough balance, so it never goes negative
         if (amount <= balance) {
             balance = balance - amount;
-            System.out.println(threadName + " withdraw " + amount + ". Balance: " + balance);
+            System.out.println(threadName + " withdrew " + amount + ". Balance: " + balance);
         } else {
             System.out.println(
                     threadName + " failed to withdraw " + amount + ". Insufficient balance. Balance: " + balance);
